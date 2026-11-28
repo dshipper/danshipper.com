@@ -142,6 +142,13 @@
       "notes": "Announcement date: May 21, 2025. Amount: $2M. Lead investors: Reid Hoffman AND StartingLine VC (co-led — not solely Reid Hoffman). The claim that Reid Hoffman alone led is incorrect. Bedrock is listed as investor separately, suggesting prior investment."
     },
     {
+      "topic": "every_series_a",
+      "claim": "Every raised a $17.5 million Series A at a $110 million post-money valuation, led by Jesse Beyroutey of IA Ventures, with participation from Nicholas Thompson, Alex Rattray, Betaworks, and others. Announced November 25, 2026. Every is a 35-person company.",
+      "source_url": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+      "confidence": "high",
+      "notes": "From Dan's announcement. He retains full control of the company."
+    },
+    {
       "topic": "every_studio",
       "claim": "Every Studio is Every's product incubation arm, launched October 15, 2024. It functions as an in-house incubator for AI consumer apps, placing entrepreneurs-in-residence (EIRs) on three-month engagements to build products within Every's subscription bundle.",
       "source_url": "https://every.to/on-every/introducing-every-studio",
